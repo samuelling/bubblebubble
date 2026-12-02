@@ -27,5 +27,12 @@ While it draws:
 
 ## Build
 
-Open `bubblebubble.xcodeproj` in Xcode 16 or later, pick your team under
-Signing & Capabilities, and run on an iPhone (iOS 17+).
+Open `bubblebubble.xcodeproj` in Xcode 16 or later, choose your iPhone, and press Run (iOS 17+).
+The team is already set; bundle ID `com.samuelling.bubblebubble`.
+
+## TestFlight
+
+`.github/workflows/testflight.yml` archives the app and uploads it to App Store Connect. Run it from
+Actions → TestFlight → Run workflow, or push a tag like `v1.0.1`. It needs three repository secrets:
+`ASC_KEY_ID`, `ASC_ISSUER_ID` and `ASC_KEY_P8` (the text of an App Store Connect API key with the Admin role),
+and an app record for `com.samuelling.bubblebubble` in App Store Connect.
