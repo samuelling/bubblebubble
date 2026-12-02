@@ -32,7 +32,7 @@ The team is already set; bundle ID `com.samuelling.bubblebubble`.
 
 ## TestFlight
 
-`.github/workflows/testflight.yml` archives the app and uploads it to App Store Connect. Run it from
-Actions → TestFlight → Run workflow, or push a tag like `v1.0.1`. It needs three repository secrets:
-`ASC_KEY_ID`, `ASC_ISSUER_ID` and `ASC_KEY_P8` (the text of an App Store Connect API key with the Admin role),
-and an app record for `com.samuelling.bubblebubble` in App Store Connect.
+Builds go up through the Screech repo, which already holds the App Store Connect key:
+Screech → Actions → "TestFlight (another repo)" → Run workflow, with repo `bubblebubble`
+(the defaults). It archives this repo and uploads it to App Store Connect. The app needs an
+app record for `com.samuelling.bubblebubble` there.
